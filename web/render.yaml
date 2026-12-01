@@ -9,7 +9,7 @@ services:
     rootDir: web
     buildCommand: bash build.sh
     startCommand: gunicorn config.wsgi:application
-    healthCheckPath: /api/health/
+    healthCheckPath: /ping/
     envVars:
       - key: PYTHON_VERSION
         value: 3.13.7

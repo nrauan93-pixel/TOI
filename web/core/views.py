@@ -1,6 +1,7 @@
 from django.contrib.staticfiles import finders
 from django.db import connection
 from django.db.models import Count, Q
+from django.http import HttpResponse
 from django.shortcuts import render
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -28,6 +29,12 @@ def home(request):
         # Фото для главного экрана: положите файл static/img/hero.jpg, и он появится сам.
         "hero_image": "img/hero.jpg" if finders.find("img/hero.jpg") else None,
     })
+
+
+def ping(request):
+    """Лёгкая проверка для cron-job.org и Render: будит сервер, но не трогает базу.
+    Так бесплатная база Neon может спать, и её лимит часов не тратится."""
+    return HttpResponse("ok", content_type="text/plain")
 
 
 @api_view(["GET"])

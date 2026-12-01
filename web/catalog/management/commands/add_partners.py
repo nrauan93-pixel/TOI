@@ -90,7 +90,8 @@ class Command(BaseCommand):
             city=City.objects.get(slug=info["city"]),
             status=Service.Status.PUBLISHED,
             is_demo=False,
-            is_verified=True,
+            # "verified": false — исполнитель добавлен из открытых каталогов и ещё не подтвердил данные.
+            is_verified=data.get("verified", True),
             **fields,
         )
         for order, package in enumerate(data.get("packages", [])):

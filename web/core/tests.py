@@ -89,3 +89,12 @@ class AnalyticsTests(_TC):
         html = self.client.get("/").content.decode()
         self.assertIn('ym(12345678, "init"', html)
         self.assertIn("gtag/js?id=G-ABC123", html)
+
+
+class PingTests(TestCase):
+    def test_ping_does_not_touch_database(self):
+        """/ping/ будит сервер, но не обращается к базе (чтобы Neon мог спать)."""
+        with self.assertNumQueries(0):
+            response = self.client.get("/ping/")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, b"ok")
