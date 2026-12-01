@@ -1,0 +1,23 @@
+{
+ "username": "dream_show",
+ "email": "",
+ "first_name": "Dream Show",
+ "verified": false,
+ "service": {
+  "slug": "dream-show-almaty",
+  "category": "show",
+  "city": "almaty",
+  "title": "Dream Show — спецэффекты",
+  "short_description": "Тяжёлый дым и холодные фонтаны для ключевых моментов",
+  "description": "Спецэффекты для торжеств: тяжёлый дым и холодные фонтаны для первого танца и выхода молодых.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Dream Show: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$pgjYIIKvnlZBCyK28ojxgy$6T0RB26I8NmFVWtVDOTa5AejvgyOf1ENj6sl3O0I/jo="
+}

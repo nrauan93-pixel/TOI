@@ -1,0 +1,23 @@
+{
+ "username": "lezik_video",
+ "email": "",
+ "first_name": "Lezik",
+ "verified": false,
+ "service": {
+  "slug": "lezik-video-almaty",
+  "category": "photo-video",
+  "city": "almaty",
+  "title": "Lezik — видеограф",
+  "short_description": "Съёмка, монтаж и сценарий роликов с мероприятий",
+  "description": "Видеограф: снимает, монтирует и пишет сценарии роликов с мероприятий.",
+  "price_from": 30000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Lezik: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$3Nct6VXYTt2AurOGTISvl9$pGoWotlScuiTnDSneyrWsmeIgioFMBfsEqCIKvnNS4Y="
+}

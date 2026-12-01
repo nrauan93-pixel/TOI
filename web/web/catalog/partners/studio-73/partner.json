@@ -1,0 +1,23 @@
+{
+ "username": "studio73",
+ "email": "",
+ "first_name": "Studio 73",
+ "verified": false,
+ "service": {
+  "slug": "studio-73-almaty",
+  "category": "photo-video",
+  "city": "almaty",
+  "title": "Studio 73 — фотостудия",
+  "short_description": "8 залов с разным светом и декором, Медеуский район",
+  "description": "Фотостудия в Медеуском районе: восемь залов с разным светом и декором для фотосессий и love story. Цена за час аренды.",
+  "price_from": 7000,
+  "price_unit": "hour",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Studio 73: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$PTFa0oDDcJuOE6XcxzCeyE$U3V4iEOTYXV/qD//x0KrvEtzuhQr0/HCqZi4vPzHG8A="
+}

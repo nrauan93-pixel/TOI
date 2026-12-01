@@ -1,0 +1,23 @@
+{
+ "username": "chernetsova_mobile",
+ "email": "",
+ "first_name": "Анастасия Чернецова",
+ "verified": false,
+ "service": {
+  "slug": "chernetsova-mobilograf-almaty",
+  "category": "photo-video",
+  "city": "almaty",
+  "title": "Анастасия Чернецова — мобилограф",
+  "short_description": "Reels и отчётные видео для соцсетей, 4 года опыта",
+  "description": "Мобилограф с опытом 4 года: reels и отчётные видео с праздника для соцсетей.",
+  "price_from": 20000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Анастасия Чернецова: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$lu6tAzV2PzDIK7coElnl8j$2ZNaMX9HaHibeq3g8pPIXADN3rwdzbR0EBVVOf/aLbI="
+}

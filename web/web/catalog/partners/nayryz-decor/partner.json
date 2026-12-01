@@ -1,0 +1,23 @@
+{
+ "username": "nayryz_decor",
+ "email": "",
+ "first_name": "Nayryz Decor",
+ "verified": false,
+ "service": {
+  "slug": "nayryz-decor-almaty",
+  "category": "decor",
+  "city": "almaty",
+  "title": "Nayryz Decor",
+  "short_description": "Студия декора, 10+ лет, оформление из необычных материалов",
+  "description": "Студия декора с опытом более 10 лет. Оформление мероприятий любого масштаба, в том числе из необычных материалов.",
+  "price_from": 50000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "nayryzdecor"
+ },
+ "photo_alts": {
+  "01": "Nayryz Decor: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$G4paDT1LewaoDYuyyaBkiJ$mOqprWFJJZGs5TOqmZvYsU1uiqJ4QwzWdC9Qy89qdz4="
+}

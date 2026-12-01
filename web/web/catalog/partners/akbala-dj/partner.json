@@ -1,0 +1,23 @@
+{
+ "username": "akbala_dj",
+ "email": "",
+ "first_name": "AKBALA",
+ "verified": false,
+ "service": {
+  "slug": "akbala-dj-almaty",
+  "category": "music",
+  "city": "almaty",
+  "title": "AKBALA — DJ",
+  "short_description": "Диджей на свадьбы и тои, 6+ лет опыта",
+  "description": "Диджей с опытом более 6 лет: свадьбы, тои, корпоративы и вечеринки.",
+  "price_from": 150000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "AKBALA: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$hh5orIy9l93csqlxUU8WrZ$9fB8uXBMU4r6cGJ838LEQg4EV+IqroT08PUQsG4WanQ="
+}

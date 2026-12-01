@@ -1,0 +1,23 @@
+{
+ "username": "zakaztortov",
+ "email": "",
+ "first_name": "ZakazTortov.kz",
+ "verified": false,
+ "service": {
+  "slug": "zakaztortov-almaty",
+  "category": "cake",
+  "city": "almaty",
+  "title": "ZakazTortov.kz",
+  "short_description": "Круглосуточная кондитерская, мкр Керемет",
+  "description": "Круглосуточная кондитерская в мкр Керемет (Бостандыкский район): торты на заказ.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "ZakazTortov.kz: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$ianEUq3kUsRI8x6nfKUl9A$hJAcMiTm0OT+EiQbT0l3BVTg2B8KbCSjoEHp0hRNeY4="
+}

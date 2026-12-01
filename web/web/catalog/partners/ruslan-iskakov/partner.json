@@ -1,0 +1,23 @@
+{
+ "username": "ruslan_iskakov",
+ "email": "",
+ "first_name": "Руслан Искаков",
+ "verified": false,
+ "service": {
+  "slug": "ruslan-iskakov-almaty",
+  "category": "host",
+  "city": "almaty",
+  "title": "Руслан Искаков — тамада и асаба",
+  "short_description": "Двуязычный ведущий: свадьбы, қыз ұзату, құдалық, тұсау кесу, юбилеи",
+  "description": "Тамада, асаба и ведущий из Алматы. Проводит свадьбы, қыз ұзату, құдалық, тұсау кесу, юбилеи и корпоративы в традиционном и современном формате. Ведёт на казахском и русском.",
+  "price_from": 180000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "iskakov_showman"
+ },
+ "photo_alts": {
+  "01": "Руслан Искаков: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$Ro3P5ebwxcaGKPJWbw4Lmh$3p3tVqYrvyqoIvD5sdXOUoj8yOHYdXmGMks+FHvTs7o="
+}

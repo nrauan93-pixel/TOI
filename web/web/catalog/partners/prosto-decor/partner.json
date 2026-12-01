@@ -1,0 +1,23 @@
+{
+ "username": "prosto_decor",
+ "email": "",
+ "first_name": "просто decor",
+ "verified": false,
+ "service": {
+  "slug": "prosto-decor-almaty",
+  "category": "decor",
+  "city": "almaty",
+  "title": "просто decor — фотозоны",
+  "short_description": "Аренда фотозон под ключ",
+  "description": "Аренда готовых фотозон под ключ для свадеб, тоев и праздников.",
+  "price_from": 30000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "просто decor: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$nvdDfYozDnvQ6wHwX5zyYT$CObfM7CgXclWOCAeLDaGbyXBDK0q7dN20F3hmAR9Ar4="
+}

@@ -1,0 +1,23 @@
+{
+ "username": "arfa_live",
+ "email": "",
+ "first_name": "Арфа",
+ "verified": false,
+ "service": {
+  "slug": "arfa-live-almaty",
+  "category": "music",
+  "city": "almaty",
+  "title": "Арфа — живая музыка",
+  "short_description": "Живая арфа для церемонии и банкета",
+  "description": "Живая арфа для музыкального сопровождения церемонии, встречи гостей и банкета.",
+  "price_from": 500000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Арфа: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$ClzqxEHDwu2QiZezAUprJf$J9438+lfjHrUPVRh5OS/6r9ta5X1CcG6ew3CPkRS/NA="
+}

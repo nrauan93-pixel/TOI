@@ -1,0 +1,23 @@
+{
+ "username": "martini_show",
+ "email": "",
+ "first_name": "Martini Show",
+ "verified": false,
+ "service": {
+  "slug": "martini-show-almaty",
+  "category": "show",
+  "city": "almaty",
+  "title": "Martini Show — шоу-программа",
+  "short_description": "Шоу в бокале, воздушное кольцо, постановочные номера",
+  "description": "Шоу-программы для тоев и праздников: шоу в бокале, воздушное кольцо и постановочные номера.",
+  "price_from": 60000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Martini Show: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$gzGZIY66vnzUjpf3UK0fvj$rVxK2bWTWX1O88HeCJF07YeEEoTKzUurnmsyFS5MOsQ="
+}

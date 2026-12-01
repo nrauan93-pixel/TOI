@@ -1,0 +1,23 @@
+{
+ "username": "dastur_show",
+ "email": "",
+ "first_name": "Дәстүр шоу",
+ "verified": false,
+ "service": {
+  "slug": "dastur-show-almaty",
+  "category": "show",
+  "city": "almaty",
+  "title": "«Дәстүр шоу» — ансамбль",
+  "short_description": "Традиционные номера разных народов, 20 лет опыта",
+  "description": "Ансамбль с традиционными номерами разных народов и 20-летним опытом выступлений на тоях и праздниках.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "«Дәстүр шоу»: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$jZDYyCtwlh59zRw1x6E0mR$UE3KQcT9GMj8lpytGMs0KexQgoCy8SP/aSjf6JYlCM8="
+}

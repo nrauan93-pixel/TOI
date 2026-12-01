@@ -1,0 +1,23 @@
+{
+ "username": "bonbox_decor",
+ "email": "",
+ "first_name": "Bonbox Decor",
+ "verified": false,
+ "service": {
+  "slug": "bonbox-decor-almaty",
+  "category": "decor",
+  "city": "almaty",
+  "title": "Bonbox Decor",
+  "short_description": "Президиум, фотозоны, текстиль, живые цветы, монтаж под ключ",
+  "description": "Студия оформления: президиум, фотозоны, текстиль, живые цветы, монтаж и демонтаж под ключ. Свадьбы, юбилеи, дни рождения и корпоративы.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "bonbox.decor"
+ },
+ "photo_alts": {
+  "01": "Bonbox Decor: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$dle4mJI1KLKYRC6yesAuDH$u0yb4JUySEqFEvQLYp14kED/QlpM/Tzamd7JIlDbCWI="
+}

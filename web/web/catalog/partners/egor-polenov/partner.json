@@ -1,0 +1,23 @@
+{
+ "username": "egor_polenov",
+ "email": "",
+ "first_name": "Егор Поленов",
+ "verified": false,
+ "service": {
+  "slug": "egor-polenov-almaty",
+  "category": "photo-video",
+  "city": "almaty",
+  "title": "Егор Поленов — фотограф",
+  "short_description": "Репортаж и постановка, почасовые пакеты и love story",
+  "description": "Фотограф: репортажная и постановочная съёмка свадеб и тоев, почасовые пакеты и love story.",
+  "price_from": 30000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Егор Поленов: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$krryCgEka6tSeFM9cAM8nu$GvoyGC/qYpNOf8ZSEl00JAdbKhMenZKVV3IwJZJ1Kb4="
+}

@@ -1,0 +1,23 @@
+{
+ "username": "vadim_fisher",
+ "email": "",
+ "first_name": "Вадим Фишер",
+ "verified": false,
+ "service": {
+  "slug": "vadim-fisher-almaty",
+  "category": "host",
+  "city": "almaty",
+  "title": "Вадим Фишер — ведущий",
+  "short_description": "Трёхъязычный ведущий, 10+ лет, казахские традиции",
+  "description": "Ведущий с опытом более 10 лет. Специализируется на казахских свадебных традициях: шілдехана, тұсау кесу, қыз ұзату. Ведёт на казахском, русском и английском.",
+  "price_from": 150000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "vadim_fisher_showman"
+ },
+ "photo_alts": {
+  "01": "Вадим Фишер: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$stxK101gJH1HtiSlqsJgMB$X6D8FPZ1LTOlBkEakf/AqTxEaDLaH0Jo8GY0gnCSyMs="
+}

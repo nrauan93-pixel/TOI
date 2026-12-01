@@ -1,0 +1,23 @@
+{
+ "username": "dj_day",
+ "email": "",
+ "first_name": "DJ Day",
+ "verified": false,
+ "service": {
+  "slug": "dj-day-almaty",
+  "category": "music",
+  "city": "almaty",
+  "title": "DJ Day — Данил Егоричев",
+  "short_description": "Event-диджей для свадеб и корпоративов",
+  "description": "Event-диджей для свадеб, корпоративов и частных вечеринок.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "DJ Day: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$TMbVkboZgL0DX2ijkqsjjx$fSj75nd7DnMWqv46NMBKUTM0yi52leq1spItpdhwueQ="
+}

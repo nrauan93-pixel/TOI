@@ -1,0 +1,23 @@
+{
+ "username": "ms_bakery",
+ "email": "",
+ "first_name": "MS Bakery",
+ "verified": false,
+ "service": {
+  "slug": "ms-bakery-almaty",
+  "category": "cake",
+  "city": "almaty",
+  "title": "MS Bakery",
+  "short_description": "Кондитерская-пекарня, бульвар Бухар жырау",
+  "description": "Кондитерская-пекарня на бульваре Бухар жырау (Бостандыкский район).\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "MS Bakery: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$37pYFiGasYi4n6iyw23rXp$asom3OAr3+yc9I9u2rLOfkxHzhYqga4xskF1+fA12Lk="
+}

@@ -1,0 +1,23 @@
+{
+ "username": "rauan_toktarbek",
+ "email": "",
+ "first_name": "Рауан Токтарбек",
+ "verified": false,
+ "service": {
+  "slug": "rauan-toktarbek-almaty",
+  "category": "host",
+  "city": "almaty",
+  "title": "Рауан Токтарбек — тамада и певец",
+  "short_description": "Тамада и вокалист, 7 лет опыта, тои в стиле ретро-90-х и современном",
+  "description": "Тамада, ведущий и певец с опытом 7 лет. Проводит свадьбы, қыз ұзату и юбилеи в стиле ретро-90-х и в современном формате, исполняет вокальные номера. Итоговая цена зависит от даты и числа гостей.",
+  "price_from": 60000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "rauan_berekbusunov"
+ },
+ "photo_alts": {
+  "01": "Рауан Токтарбек: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$US6EGBEMQxVGZRFqSHcHIe$dVTw/b0xHzvBW9UvIXrTegHXmvVcEI2WWS7pb5JJbPw="
+}

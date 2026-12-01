@@ -1,0 +1,23 @@
+{
+ "username": "malli_botanicals",
+ "email": "",
+ "first_name": "Malli Botanicals",
+ "verified": false,
+ "service": {
+  "slug": "malli-botanicals-almaty",
+  "category": "decor",
+  "city": "almaty",
+  "title": "Malli Botanicals — флористика",
+  "short_description": "Цветочная студия: оформление торжеств живыми цветами",
+  "description": "Цветочная студия: букеты и оформление торжеств живыми цветами.",
+  "price_from": 300000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Malli Botanicals: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$cSUBAMj9cmsoJSBt3aKzFe$Jgzvr/2WNBmAsn8I/79ly2LlVYPdkot8/AneSdHQtQs="
+}

@@ -1,0 +1,23 @@
+{
+ "username": "andrey_malevich",
+ "email": "",
+ "first_name": "Андрей Малевич",
+ "verified": false,
+ "service": {
+  "slug": "andrey-malevich-almaty",
+  "category": "host",
+  "city": "almaty",
+  "title": "Андрей Малевич — ведущий",
+  "short_description": "8 лет, 500+ мероприятий, импровизация и интерактив",
+  "description": "Ведущий с опытом 8 лет и более чем 500 мероприятиями в Казахстане и за рубежом. Юмор, импровизация, конкурсы и интерактив. Ведёт на русском. Пакеты: юбилей от 400 000 ₸, свадьба от 500 000 ₸.",
+  "price_from": 400000,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": "wowmalevich"
+ },
+ "photo_alts": {
+  "01": "Андрей Малевич: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$cmmv8Y08x7Smw5OQMi8tGw$8ag8T3wv/2wSucY+zMjp131fuNAqkkMOjqxQGtRN0aw="
+}

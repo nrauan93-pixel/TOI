@@ -1,0 +1,23 @@
+{
+ "username": "dj_ali",
+ "email": "",
+ "first_name": "DJ Ali",
+ "verified": false,
+ "service": {
+  "slug": "dj-ali-almaty",
+  "category": "music",
+  "city": "almaty",
+  "title": "DJ Ali",
+  "short_description": "Диджей для свадеб, вечеринок и корпоративов",
+  "description": "Диджей для свадеб, вечеринок и корпоративов в Алматы.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "DJ Ali: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$25cCpb8vzDD4bsXVEasikC$Xa0yxvfrw00ortQDzzg2Ecr63Cwg1YOI3O61Vx+u+sQ="
+}

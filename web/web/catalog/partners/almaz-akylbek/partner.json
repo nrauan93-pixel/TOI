@@ -1,0 +1,23 @@
+{
+ "username": "almaz_akylbek",
+ "email": "",
+ "first_name": "Алмаз Акылбек",
+ "verified": false,
+ "service": {
+  "slug": "almaz-akylbek-almaty",
+  "category": "host",
+  "city": "almaty",
+  "title": "Алмаз Акылбек — ведущий",
+  "short_description": "Ведущий на свадьбы, тои и юбилеи на казахском и русском",
+  "description": "Ведущий из Алматы: свадьбы, тои, юбилеи, дни рождения и корпоративы. Ведёт на казахском и русском.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Алмаз Акылбек: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$UcQA9DPFWpDTckdVFGDXh8$cCaVDh49wPRa7GyDKTzfVHowhrOvZxGifoPOO+JvvLs="
+}

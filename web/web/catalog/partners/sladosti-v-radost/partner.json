@@ -1,0 +1,23 @@
+{
+ "username": "sladosti_v_radost",
+ "email": "",
+ "first_name": "Сладости в радость",
+ "verified": false,
+ "service": {
+  "slug": "sladosti-v-radost-almaty",
+  "category": "cake",
+  "city": "almaty",
+  "title": "Сладости в радость",
+  "short_description": "Расписные пряники, зефир, сладкие подарки",
+  "description": "Расписные пряники, зефир и сладкие подарки на заказ, в том числе наборы для гостей.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Сладости в радость: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$somLjxfjcbX1kcYpLVUqpc$h4UXlUavncZ2pQlOPj7OOmz5GkRhOcnUvmPNYTs5VyI="
+}

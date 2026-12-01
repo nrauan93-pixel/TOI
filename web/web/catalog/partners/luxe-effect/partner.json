@@ -1,0 +1,23 @@
+{
+ "username": "luxe_effect",
+ "email": "",
+ "first_name": "Luxe Effect",
+ "verified": false,
+ "service": {
+  "slug": "luxe-effect-almaty",
+  "category": "show",
+  "city": "almaty",
+  "title": "Luxe Effect — спецэффекты",
+  "short_description": "Тяжёлый дым, холодный фонтан, снег, дымные пузыри",
+  "description": "Команда спецэффектов для свадеб и тоев: тяжёлый дым для первого танца, холодные фонтаны, снег и дымные пузыри.\n\nЦена по запросу, уточните в заявке.",
+  "price_from": 0,
+  "price_unit": "event",
+  "phone": "",
+  "instagram": ""
+ },
+ "photo_alts": {
+  "01": "Luxe Effect: обложка карточки"
+ },
+ "packages": [],
+ "password_hash": "pbkdf2_sha256$1000000$DusP3GOsMNI3WmCM0QiebF$UnETpPO3BaQGpqkWEFULXvUtUmWu8v380MnEO/GDEF0="
+}
